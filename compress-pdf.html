@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Compress PDF</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+</head>
+<body>
+  <header>All-in-One Converter</header>
+
+  <div class="container">
+    <div class="tool-card">
+      <h2>Compress PDF</h2>
+      <p>Drag & drop your PDF below to compress it instantly in your browser.</p>
+
+      <input type="file" id="fileElem" accept="application/pdf">
+
+      <progress id="progressBar" value="0" max="100" style="display:none;"></progress>
+      <a id="downloadBtn" href="#" style="display:none;">Download Compressed PDF</a>
+    </div>
+  </div>
+
+  <footer>© 2025 All-in-One Converter</footer>
+  <script src="js/compress.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unlock PDF - All-in-One Converter</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Load pdf-lib from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+</head>
+<body>
+  <h1>Unlock PDF</h1>
+  <p>Select a password-protected PDF to remove its password directly in your browser.</p>
+
+  <div class="tool-grid">
+    <div class="tool-card" style="width:100%; max-width:400px; margin:auto;">
+      <input type="file" id="fileInput" accept="application/pdf"><br><br>
+      <input type="password" id="passwordInput" placeholder="Enter password"><br><br>
+      <button id="unlockBtn">Unlock PDF</button>
+      <p id="status"></p>
+      <a id="downloadBtn" href="#" style="display:none;">Download Unlocked PDF</a>
+    </div>
+  </div>
+
+  <script src="js/unlock.js"></script>
+</body>
+</html>
